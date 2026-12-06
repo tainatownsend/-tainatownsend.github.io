@@ -86,7 +86,7 @@ Antes de uma mudança grande, você também pode baixar uma cópia completa em *
 
 ## Configuração da publicação
 
-A configuração prevista em **Settings → Pages** é:
+Abra [Settings → Pages](https://github.com/tainatownsend/-tainatownsend.github.io/settings/pages) para ativar a publicação com estas opções:
 
 - **Source:** Deploy from a branch.
 - **Branch:** main.
