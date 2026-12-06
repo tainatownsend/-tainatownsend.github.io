@@ -1,0 +1,72 @@
+{
+  "education": [
+    {
+      "title": "PhD in Business Administration",
+      "institution": "Universidade Nove de Julho (UNINOVE)",
+      "year": 2022
+    },
+    {
+      "title": "Master's in Business Administration",
+      "institution": "Universidade Nove de Julho (UNINOVE)",
+      "year": 2018
+    },
+    {
+      "title": "Bachelor's in Business Administration",
+      "institution": "Universidade Nove de Julho (UNINOVE)",
+      "year": 2016
+    },
+    {
+      "title": "Degree in Human Resources Management",
+      "institution": "Universidade Nove de Julho (UNINOVE)",
+      "year": 2012
+    }
+  ],
+  "internationalEducation": [
+    {
+      "title": "Fall School Residential Seminar – Entrepreneurship and Innovation",
+      "institution": "Grenoble École de Management",
+      "location": "Paris, France",
+      "year": 2019,
+      "duration": "40 hours"
+    },
+    {
+      "title": "Advanced Topics in Project Management and Technical Visits",
+      "institution": "Bentley University",
+      "location": "Boston, United States",
+      "year": 2017,
+      "duration": "40 hours"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Professional Scrum Product Owner I",
+      "shortName": "PSPO I",
+      "issuer": "Scrum.org",
+      "issued": "August 2021",
+      "credentialId": "689896",
+      "link": "https://www.scrum.org/certificates/689896"
+    },
+    {
+      "title": "Professional Scrum Master I",
+      "shortName": "PSM I",
+      "issuer": "Scrum.org",
+      "issued": "July 2021",
+      "credentialId": "681029",
+      "link": "https://www.scrum.org/certificates/681029"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Portuguese",
+      "proficiency": "Native or bilingual proficiency"
+    },
+    {
+      "name": "English",
+      "proficiency": "Native or bilingual proficiency"
+    },
+    {
+      "name": "Spanish",
+      "proficiency": "Full professional proficiency"
+    }
+  ]
+}

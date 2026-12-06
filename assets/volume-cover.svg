@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="400" viewBox="0 0 680 400">
+<rect width="680" height="400" fill="#f6eefc"/>
+<g font-family="Arial, sans-serif"><text x="42" y="49" fill="#736580" font-size="13" letter-spacing="2">DISTRIBUTION ANALYTICS</text><text x="42" y="91" fill="#30253f" font-size="27" font-weight="600">A closer look at order volume.</text></g>
+<g stroke="#ddd5e7" stroke-width="1"><path d="M42 151H638M42 212H638M42 273H638M42 334H638"/></g>
+<g fill="#d7b3ef"><rect x="52" y="215" width="25" height="119" rx="4"/><rect x="92" y="196" width="25" height="138" rx="4"/><rect x="132" y="205" width="25" height="129" rx="4"/><rect x="172" y="182" width="25" height="152" rx="4"/><rect x="212" y="169" width="25" height="165" rx="4"/><rect x="252" y="250" width="25" height="84" rx="4"/><rect x="292" y="256" width="25" height="78" rx="4"/></g>
+<g fill="#820ad1"><rect x="364" y="202" width="25" height="132" rx="4"/><rect x="404" y="189" width="25" height="145" rx="4"/><rect x="444" y="213" width="25" height="121" rx="4"/><rect x="484" y="175" width="25" height="159" rx="4"/><rect x="524" y="154" width="25" height="180" rx="4"/><rect x="564" y="242" width="25" height="92" rx="4"/><rect x="604" y="260" width="25" height="74" rx="4"/></g>
+<g fill="#736580" font-family="Arial, sans-serif" font-size="14"><text x="52" y="367">Week 1</text><text x="364" y="367">Week 2</text><text x="638" y="49" text-anchor="end" font-size="12">ILLUSTRATIVE DATA</text></g>
+</svg>

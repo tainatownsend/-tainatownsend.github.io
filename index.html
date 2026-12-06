@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore Taina Townsend’s applied data science and distribution analytics projects.">
+  <meta name="theme-color" content="#faf9fc">
+  <title>Taina Townsend — Data Science Portfolio</title>
+  <link rel="preload" href="assets/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="projects.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Taina Townsend, home">Taina <span>Townsend</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-resume" href="resume.pdf">Resume</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-visual">
+        <div class="portrait"><img src="profile.jpg" alt="Taina Townsend" width="640" height="853" fetchpriority="high"></div>
+      </div>
+      <div class="hero-copy">
+        <p class="greeting">Hello, I’m</p>
+        <h1 id="hero-title">Taina <span>Townsend</span></h1>
+        <p class="eyebrow">Data Analyst · Applied Data Science</p>
+        <p class="portrait-caption"><span>From operations</span><span>to insight.</span></p>
+        <div class="actions hero-actions">
+          <a class="button primary" href="#projects">Explore projects</a>
+          <a class="button secondary" href="resume.pdf">View Resume</a>
+        </div>
+        <div id="portrait-links" aria-label="Professional profiles and email"></div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section" aria-labelledby="about-title">
+      <div class="section-head"><div><p class="eyebrow">The person behind the work</p><h2 id="about-title">About me</h2></div></div>
+      <div class="about-content"><p id="bio"></p><div id="expertise"></div></div>
+    </section>
+
+    <section id="projects" class="projects-section" aria-labelledby="projects-title">
+      <div class="section-head">
+        <div><p class="eyebrow">Selected work</p><h2 id="projects-title">Projects</h2></div>
+        <p class="section-intro">Exploring data through real<br class="desktop-break"> operational questions.</p>
+      </div>
+      <div id="cards" aria-live="polite"><p class="loading">Loading projects…</p></div>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-title">
+      <div class="section-head"><div><p class="eyebrow">Writing & ideas</p><h2 id="publications-title">Publications</h2></div></div>
+      <div id="papers"></div>
+    </section>
+
+    <noscript><p class="no-script">Enable JavaScript to see the portfolio or read the <a href="projects.md">project list</a>.</p></noscript>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section id="contact" class="footer-contact" aria-labelledby="contact-title">
+        <div class="footer-invitation"><h2 id="contact-title">Get in touch</h2><p>Have a question about my work?<br>I’d love to hear from you.</p></div>
+        <div class="contact-links"><div id="contact-email"></div><div id="socials" aria-label="Professional links and Resume"></div></div>
+      </section>
+      <div class="footer-bottom"><p>© <span id="copyright-year">2026</span> Taina Townsend</p><a href="#home">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>

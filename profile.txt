@@ -1,0 +1,8 @@
+Bio: I started on the warehouse floor at lululemon before moving into production control and distribution analytics. Today I use that experience to investigate fulfillment problems and help teams plan their work.
+Areas of practice: Distribution analytics | E-commerce fulfillment | Production control | Root cause investigation
+Tools: SQL | Oracle | Snowflake | Power BI | Power Query | DAX | Excel
+Education: PhD in Business Administration — Universidade Nove de Julho (UNINOVE) (2022) | Master's in Business Administration — Universidade Nove de Julho (UNINOVE) (2018) | Bachelor's in Business Administration — Universidade Nove de Julho (UNINOVE) (2016) | Degree in Human Resources Management — Universidade Nove de Julho (UNINOVE) (2012)
+GitHub: https://github.com/tainatownsend
+Medium: https://medium.com/
+LinkedIn: https://ca.linkedin.com/in/tainatownsend
+Email: taina.alves06@gmail.com

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="400" viewBox="0 0 680 400">
+<rect width="680" height="400" fill="#eeeef5"/>
+<g font-family="Arial, sans-serif"><text x="42" y="49" fill="#736580" font-size="13" letter-spacing="2">SQL · LEARNING BY DOING</text><text x="42" y="91" fill="#30253f" font-size="27" font-weight="600">From a question to a query.</text></g>
+<rect x="42" y="130" width="596" height="226" rx="10" fill="#30283e"/>
+<path d="M42 171H638" stroke="#4a405a"/>
+<text x="65" y="157" fill="#c2b6d4" font-family="Arial, sans-serif" font-size="12">fulfillment.sql</text>
+<g font-family="monospace" font-size="19"><g fill="#7c708e" font-size="14"><text x="65" y="208">1</text><text x="65" y="244">2</text><text x="65" y="280">3</text><text x="65" y="316">4</text></g><text x="104" y="209" fill="#dfb3ff">SELECT <tspan fill="#eee9f5">status, </tspan>COUNT<tspan fill="#eee9f5">(*) </tspan>AS<tspan fill="#eee9f5"> orders</tspan></text><text x="104" y="245" fill="#dfb3ff">FROM <tspan fill="#eee9f5">orders</tspan></text><text x="104" y="281" fill="#dfb3ff">GROUP BY <tspan fill="#eee9f5">status</tspan></text><text x="104" y="317" fill="#dfb3ff">ORDER BY <tspan fill="#eee9f5">orders </tspan>DESC<tspan fill="#eee9f5">;</tspan></text></g>
+</svg>
