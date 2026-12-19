@@ -71,6 +71,7 @@ async function profile() {
     languages: '<svg viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4V4Zm3 4h10M7 12h7"/></svg>'
   };
   const expertise = document.querySelector('#expertise');
+  const qualificationsPanel = document.querySelector('#qualifications');
   for (const [name,key] of [['Areas of practice','practice'],['Tools','tools']]) {
     const panel = expertisePanel(name,artwork[key]);
     const items = node('ul','',name === 'Tools' ? 'tools-list' : 'practice-list');
@@ -81,7 +82,7 @@ async function profile() {
   for (const [title,key,icon] of [['Education','education','education'],['International education','internationalEducation','international']]) {
     const panel = expertisePanel(title,artwork[icon],'expertise-wide');
     panel.append(educationList(qualifications[key]));
-    expertise.append(panel);
+    qualificationsPanel.append(panel);
   }
   const certifications = expertisePanel('Scrum certifications',artwork.certifications,'expertise-wide expertise-compact');
   const certificationList = node('ul','','certification-list');
@@ -98,7 +99,7 @@ async function profile() {
     certificationList.append(item);
   }
   certifications.append(certificationList);
-  expertise.append(certifications);
+  qualificationsPanel.append(certifications);
   const languages = expertisePanel('Languages',artwork.languages,'expertise-wide expertise-compact');
   const languageList = node('ul','','language-list');
   const languageCodes = {Portuguese:'PT',English:'EN',Spanish:'ES'};
@@ -116,7 +117,7 @@ async function profile() {
     languageList.append(item);
   }
   languages.append(languageList);
-  expertise.append(languages);
+  qualificationsPanel.append(languages);
   for (const name of ['GitHub', 'LinkedIn', 'Medium', 'Email']) {
     if (!data[name]) continue;
     const href = name === 'Email' ? 'mailto:' + data.Email : data[name];
