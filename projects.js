@@ -180,7 +180,7 @@ async function projects() {
     (technical && technicalCards ? technicalCards : cards).append(card);
     if (technical) technicalCount++; else dataCount++;
   }
-  if (!dataCount) cards.textContent = 'Data science projects will appear here.';
+  if (!dataCount) cards.textContent = 'Selected case studies coming soon.';
   if (technicalCards && !technicalCount) technicalCards.textContent = 'Technical products will appear here.';
 }
 async function publications() {
