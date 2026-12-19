@@ -139,7 +139,11 @@ async function profile() {
 async function projects() {
   const cards = document.querySelector('#cards');
   const items = entries(await read('projects.md'));
+  const technicalCards = document.querySelector('#technical-cards');
   cards.replaceChildren();
+  if (technicalCards) technicalCards.replaceChildren();
+  let dataCount = 0;
+  let technicalCount = 0;
   for (const project of items) {
     const card = node('article','','card');
     const img = node('img');
@@ -172,9 +176,12 @@ async function projects() {
     }
     body.append(tags,actions);
     card.append(cover,body);
-    cards.append(card);
+    const technical = (project.Category || '').toLowerCase() === 'technical products';
+    (technical && technicalCards ? technicalCards : cards).append(card);
+    if (technical) technicalCount++; else dataCount++;
   }
-  if (!items.length) cards.textContent = 'Projects will appear here.';
+  if (!dataCount) cards.textContent = 'Data science projects will appear here.';
+  if (technicalCards && !technicalCount) technicalCards.textContent = 'Technical products will appear here.';
 }
 async function publications() {
   const items = entries(await read('publications.md'));
@@ -207,7 +214,7 @@ async function publications() {
   if (!items.length) target.textContent = 'No publications listed yet.';
 }
 for (const [load,id] of [[profile,'bio'],[projects,'cards'],[publications,'papers']]) {
-  load().catch(() => { document.getElementById(id).textContent = 'Unable to load this section. Please refresh the page.'; });
+  load().catch(() => { document.getElementById(id).textContent = 'Unable to load this section. Please refresh the page.'; if (id === 'cards') document.getElementById('technical-cards').textContent = 'Unable to load technical products. Please refresh the page.'; });
 }
 
 document.querySelector('#copyright-year').textContent = new Date().getFullYear();
