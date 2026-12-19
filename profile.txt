@@ -1,8 +1,8 @@
-Bio: I started on the warehouse floor at lululemon before moving into production control and distribution analytics. Today I use that experience to investigate fulfillment problems and help teams plan their work.
-Areas of practice: Distribution analytics | E-commerce fulfillment | Production control | Root cause investigation
-Tools: SQL | Oracle | Snowflake | Power BI | Power Query | DAX | Excel
-Education: PhD in Business Administration — Universidade Nove de Julho (UNINOVE) (2022) | Master's in Business Administration — Universidade Nove de Julho (UNINOVE) (2018) | Bachelor's in Business Administration — Universidade Nove de Julho (UNINOVE) (2016) | Degree in Human Resources Management — Universidade Nove de Julho (UNINOVE) (2012)
+Bio: I’m a Data Analyst in DC Analytics at lululemon, based in British Columbia, Canada. My journey began on the distribution center floor and progressed through Production Control and Distribution Excellence into analytics. I combine hands-on fulfillment knowledge with SQL, business analysis, dashboard development, and root cause investigation to help teams make better operational decisions. Before moving into supply chain analytics, I worked across project delivery, research, and business analysis, including initiatives supporting large user populations. I hold a PhD in Business Administration and a professional master's degree in Project Management. I’m now building applied data science projects and technical products that connect rigorous analysis with practical business needs.
+Areas of practice: Distribution analytics | Applied data science | E-commerce fulfillment | Root cause analysis | Data quality | Technical product development
+Tools: SQL | Python | R | Oracle | Snowflake | MySQL | Power BI | Power Query | DAX | Excel | Power Automate | SharePoint
+Education: PhD in Business Administration — Universidade Nove de Julho (UNINOVE) (2022) | Professional Master's in Project Management — Universidade Nove de Julho (UNINOVE) (2018) | Bachelor's in Business Administration — Universidade Nove de Julho (UNINOVE) (2016) | Degree in Human Resources Management — Universidade Nove de Julho (UNINOVE) (2012)
 GitHub: https://github.com/tainatownsend
 Medium: https://medium.com/
-LinkedIn: https://ca.linkedin.com/in/tainatownsend
+LinkedIn: https://www.linkedin.com/in/tainatownsend
 Email: taina.alves06@gmail.com
